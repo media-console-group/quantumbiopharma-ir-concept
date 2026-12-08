@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>Quantum BioPharma Ltd. (Nasdaq: QNTM) | Investor Relations Concept</title>
+<meta name="description" content="An independent design concept for the Quantum BioPharma (Nasdaq: QNTM) investor relations page. Not affiliated with Quantum BioPharma Ltd.; the official IR site is https://www.quantumbiopharma.com/investors.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Days+One&amp;family=Archivo:wght@400;500;600;700&amp;family=Martian+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+/* mc:tokens */
+:root{
+  /* palette.mjs --brand "#25789f,#123859,accent-2=#46abce" --strategy committed  (committed)
+     accent   #25789f oklch(0.542 0.098 233.5)
+     accent-2 #46abce oklch(0.696 0.105 224.4)
+     deep     #123859 oklch(0.332 0.072 248.3)
+     measured: white on --accent-ink 6.98:1, --accent-ink on --paper 6.79:1, --text-mid on --tint 5.66:1 */
+  --H: 233.5; --Hn: 248.3;
+  --accent:        oklch(0.542 0.098 233.5); /* bright: fills on light stock; text only on dark where --check proves >= 4.5; real */
+  --accent-lo:     oklch(0.542 0.098 233.5 / 0.14);
+  --accent-lt:     oklch(0.86 0.078 233.5); /* bright accent ON dark surfaces */
+  --accent-ink:    oklch(0.46 0.095 233.5); /* TEXT, links, primary-button background */
+  --accent-ink-d:  oklch(0.40 0.083 233.5); /* hover */
+  --accent-2:      oklch(0.696 0.105 224.4); /* real */
+  --accent-2-lt:   oklch(0.86 0.084 224.4);
+  --accent-2-ink:  oklch(0.46 0.086 224.4);
+  --ink:           oklch(0.26 0.027 248.3); /* headings */
+  --deep:          oklch(0.25 0.058 248.3); /* permanently dark band */
+  --deep-2:        oklch(0.18 0.046 248.3); /* gravest band / footer */
+  --paper:         oklch(0.99 0.004 248.3);
+  --card:          oklch(0.996 0.001 248.3);
+  --tint:          oklch(0.965 0.019 233.5); /* .sec-tint band, concept note, card interiors */
+  --tint-2:        oklch(0.91 0.035 233.5); /* borders, ghost outlines, the darker of two light bands */
+  --text:          oklch(0.31 0.027 248.3);
+  --text-mid:      oklch(0.49 0.027 248.3);
+  --line:          oklch(0.30 0.010 248.3 / 0.13);
+  --line-d:        oklch(0.98 0.011 233.5 / 0.14);
+  /* surface-slot defaults (foundation surface block); retune in surface.css */
+  --sheet-edge:    oklch(0.40 0.083 233.5 / 0.26);
+  --blind:         oklch(1.00 0.000 0 / 0.5);
+  --blind-k:       oklch(1.00 0.000 0 / 0.85);
+  --sheet-neg:     oklch(0.98 0.011 233.5 / 0.05);
+  --serif:         'Days One', system-ui, sans-serif;
+  --sans:          'Archivo', system-ui, sans-serif;
+  --mono:          'Martian Mono', ui-monospace, monospace;
+  --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* mc:substrate 9576b9be1505 */
+/* mediaconsole substrate: inlined by scripts/scaffold.mjs, identical on every page. Never edit or retype it;
+   override in page/layer.css or page/surface.css (both load after it). Band: all. Hue-parametric: colours are
+   tokens or oklch(... var(--Hn)). Integrity: opaque nav, content visible without JS, print and forced-colors safe. */
+:where(:root){--wrap:1140px;--ease:cubic-bezier(0.22, 1, 0.36, 1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:88px}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none} img,svg{display:block;max-width:100%} button{font:inherit;cursor:pointer}
+::selection{background:var(--accent-lt);color:var(--deep)}
+:focus-visible{outline:2px solid var(--accent-ink);outline-offset:3px;border-radius:2px}
+.sec-dark :focus-visible,.snapshot :focus-visible,footer :focus-visible{outline-color:var(--accent-lt)}
+.wrap{width:min(var(--wrap),100% - 44px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:200;background:var(--deep);color:#fff;padding:10px 16px;border-radius:6px;font-size:.85rem;transition:top .2s var(--ease)}
+.skip-link:focus{top:12px}
+.concept-note{background:var(--tint);color:var(--accent-ink-d);font-size:.78rem;text-align:center;padding:8px 16px;position:relative;z-index:101}
+.concept-note a{color:inherit;font-weight:600;text-decoration:underline}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.35rem,5.3vw,4rem)} h2{font-size:clamp(1.7rem,3.4vw,2.5rem)} h3{font-size:clamp(1.15rem,2vw,1.4rem)}
+p{max-width:68ch}
+.eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);display:inline-flex;align-items:center;gap:9px;margin-bottom:16px}
+.eyebrow::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.lead{font-size:clamp(1.08rem,1.7vw,1.3rem);line-height:1.55;color:var(--text-mid)}
+/* four house buttons: primary + ghost on light stock, primary-light + ghost-light on dark stock.
+   Text on dark uses --accent-lt, never --accent (D16: --accent may be a mid-L real brand colour; it is a fill). */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:11px 22px;border-radius:8px;font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.02em;border:1.5px solid transparent;background:transparent;transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}
+.btn:hover{transform:translateY(-1px)} .btn .arw{font-family:var(--mono);transition:transform .2s var(--ease)} .btn:hover .arw{transform:translateX(3px)}
+.btn-primary{background:var(--accent-ink);color:#fff} .btn-primary:hover{background:var(--accent-ink-d)}
+.btn-ghost{border-color:var(--tint-2);color:var(--accent-ink)} .btn-ghost:hover{background:var(--tint);border-color:var(--accent-ink)}
+.btn-primary-light{background:var(--accent-lt);color:var(--deep)} .btn-primary-light:hover{background:var(--tint)}
+.btn-ghost-light{border-color:oklch(0.98 0.01 var(--Hn)/.4);color:#fff} .btn-ghost-light:hover{background:oklch(0.98 0.01 var(--Hn)/.1)}
+/* nav: opaque by rule (no translucency, no blur); markup is emitted by scaffold.mjs from page.json */
+.site-nav{position:sticky;top:0;z-index:100;background:var(--paper);border-bottom:1px solid var(--line);transition:box-shadow .3s var(--ease)}
+.site-nav.scrolled{box-shadow:0 6px 24px oklch(0.3 0.02 var(--Hn)/.07)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav-brand{display:flex;align-items:center;gap:12px;min-height:44px;min-width:0}
+.nav-logo{display:flex;align-items:center;flex:none}
+.nav-logo img{height:26px;width:auto}
+.nav-name{font-family:var(--serif);font-size:1.2rem;line-height:1.1;color:var(--ink)}
+.nav-tick{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;color:var(--text-mid);border:1px solid var(--line);border-radius:5px;padding:4px 8px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a:not(.btn){font-size:.86rem;font-weight:500;color:var(--text-mid);transition:color .2s var(--ease)}
+.nav-links a:not(.btn):hover{color:var(--accent-ink)}
+.nav-links a.active{color:var(--ink);text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.nav-burger{display:none;flex-direction:column;gap:5px;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:none}
+.nav-burger span{width:22px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.nav-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bands: FLAT FILLS, the floor only; page/surface.css must override them (verify FAILs flat pages) */
+main{display:block;overflow-x:clip}   /* a translated reveal or wide motif can never widen the page */
+main>section{padding:clamp(56px,8vw,104px) 0}
+.sec-white{background:var(--paper)} .sec-tint{background:var(--tint)}
+.sec-dark{background:var(--deep);color:oklch(0.9 0.008 var(--Hn))}
+.sec-dark h1,.sec-dark h2,.sec-dark h3{color:#fff} .sec-dark .eyebrow{color:var(--accent-lt)} .sec-dark .eyebrow::before{background:var(--accent)}
+.sec-dark .lead{color:oklch(0.86 0.01 var(--Hn))}
+.sec-head{max-width:660px;margin-bottom:clamp(36px,5vw,56px)} .sec-head p{margin-top:14px}
+/* data sits on its own plate: table.fin cells are transparent, never paint a band behind figures */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table.fin{width:100%;border-collapse:collapse;min-width:540px;font-size:.92rem}
+table.fin caption{text-align:left;font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-mid);padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card)}
+table.fin th,table.fin td{text-align:left;padding:14px 20px;border-bottom:1px solid var(--line)}
+table.fin tbody tr:last-child td{border-bottom:none}
+table.fin td.num{font-family:var(--mono);text-align:right;color:var(--ink);font-weight:500}
+table.fin thead th{font-weight:700;color:var(--ink);background:var(--card)}
+footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 28px}
+.fls{padding:32px 0 0;font-size:.78rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn));max-width:98ch} .fls b{color:oklch(0.85 0.01 var(--Hn))}
+.fls a{color:inherit;text-decoration:underline} .fls+.fls{padding-top:14px}
+.market-note{padding-top:18px;margin-top:18px;border-top:1px solid var(--line-d);font-size:.72rem;line-height:1.7;color:oklch(0.68 0.008 var(--Hn))}
+/* reveal: hidden only once motion.js has set html.js, so no-JS and JS failure show everything.
+   Direction variants set --reveal-from (components/motion-extra.css); stagger with style="--d:.08s". */
+.reveal{transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal:not(.in){opacity:0;transform:var(--reveal-from,translateY(20px))}
+/* motif pause: motion.js toggles .paused on #hero-motif off-screen, in a hidden tab, or via [data-motif-toggle] */
+.paused,.paused::before,.paused::after,.paused *,.paused *::before,.paused *::after{animation-play-state:paused!important}
+@media (max-width:900px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:2px;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px 20px;opacity:0;transform:translateY(-10px);visibility:hidden;pointer-events:none;transition:opacity .28s var(--ease),transform .28s var(--ease),visibility .28s;box-shadow:0 16px 30px oklch(0.3 0.02 var(--Hn)/.08)}
+  .nav-links.open{opacity:1;transform:none;visibility:visible;pointer-events:auto}
+  .nav-links li{width:100%} .nav-links a:not(.btn){display:block;padding:12px 0} .nav-links .btn{margin-top:10px;display:inline-flex}
+}
+@media (max-width:768px){ .footer-links a,.contact-col a{min-height:44px;display:flex;align-items:center} }   /* 44px tap targets; (0,1,1) so layer.css can restyle */
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important}
+  .reveal{transition:none} .js .reveal:not(.in){opacity:1;transform:none}
+  .btn:hover{transform:none} [class*="motif"]{animation:none!important} [data-motif-toggle]{display:none}
+}
+/* print (D12): decoration off, every reveal shown, dark bands re-inked dark-on-white (backgrounds may not print).
+   A custom dark band must carry .sec-dark so this, its focus ring and its heading colour all apply. */
+@media print{
+  *,*::before,*::after{background-image:none!important;box-shadow:none!important;text-shadow:none!important;animation:none!important;transition:none!important}
+  .site-nav{position:static} .nav-burger,.skip-link,[data-motif-toggle]{display:none!important}
+  .js .reveal:not(.in){opacity:1!important;transform:none!important}
+  .sec-dark,.sec-dark *,.hero,.hero *,.snapshot,.snapshot *,footer,footer *{background-color:transparent!important;color:#111!important;border-color:#bbb!important}
+  .sec-white,.sec-tint,.sec-dark,footer{background-color:#fff!important;border-top:1px solid #bbb}
+  .btn{background:transparent!important;color:#111!important;border-color:#111!important}
+  .table-scroll{overflow:visible;background:#fff!important}
+  main>section{padding:28px 0}
+}
+/* forced colors: the UA repaints every band to Canvas, so bands get a system seam instead */
+@media (forced-colors:active){
+  .sec-white,.sec-tint,.sec-dark,footer{background-image:none;border-top:1px solid CanvasText}
+  .btn{border-color:ButtonText}
+  .nav-burger span{forced-color-adjust:none;background:CanvasText}
+  .table-scroll{border-color:CanvasText}
+}
+/* mc:nav (computed: the listing chip stops fitting beside logo + burger) */
+@media (max-width:342px){.nav-tick{display:none}}
+/* mc:layer */
+/* Quantum BioPharma: prospectus archetype (numbered sections, running heads, a synopsis, one table),
+   kept full-bleed per the negative-space rule. Signature: the myelinated axon (hero + section 02). */
+h1,h2,h3{font-weight:400}
+h1{font-size:clamp(2.05rem,4.3vw,3.5rem);line-height:1.1;letter-spacing:-.012em}
+h2{font-size:clamp(1.55rem,2.9vw,2.2rem);line-height:1.14;letter-spacing:-.01em}
+.nav-logo img{height:40px}
+sup.fn{font-size:.62em;line-height:0;margin-left:.12em}
+.fn a{font-family:var(--mono);color:var(--accent-ink);text-decoration:none}
+.sec-dark .fn a,.field-blue .fn a,.photo-field .fn a{color:var(--accent-2-lt)}
+sup.fn.sep::before{content:",";margin:0 .08em}
+.btn-light{background:var(--card);color:var(--accent-ink)} .btn-light:hover{background:var(--tint)}
+
+/* running head: the prospectus device on every section */
+/* the drench hero and the blue figures field sit on mid-blue, not navy: lift the light cyan there */
+.hero,.field-blue{--accent-2-lt:oklch(0.95 0.04 224.4)}
+.runhead{max-width:none;display:flex;flex-wrap:wrap;gap:6px 22px;font:500 .68rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-2-lt);padding-bottom:12px;margin-bottom:26px;border-bottom:1px solid var(--line-d)}
+.runhead span+span::before{content:"";display:inline-block;width:18px;height:6px;border-radius:3px;background:currentColor;opacity:.55;margin-right:12px;vertical-align:1px}
+.runhead-ink{color:var(--accent-ink);border-bottom-color:var(--line)}
+
+/* hero */
+.hero{padding:clamp(36px,5vw,60px) 0 clamp(40px,5vw,64px);color:oklch(0.93 0.02 233.5)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:clamp(32px,6vw,88px);align-items:end}
+.hero h1{color:#fff;max-width:17ch}
+.hero .lead{color:oklch(0.92 0.025 233.5);margin-top:22px;max-width:60ch}
+.hero .eyebrow{color:var(--accent-2-lt)} .hero .eyebrow::before{background:var(--accent-2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.contents{border-top:1px solid var(--line-d);align-self:start;margin-top:52px}
+.contents-h{font:500 .66rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2-lt);padding:14px 0 10px}
+.contents ol{list-style:none}
+.contents a{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line-d);color:#fff;font-size:.95rem;transition:color .2s var(--ease),padding .2s var(--ease)}
+.contents a span{font:500 .7rem/1 var(--mono);color:var(--accent-2-lt)}
+.contents a:hover{padding-left:6px;color:var(--accent-2-lt)}
+.hero-axon{display:block;width:100%;height:clamp(70px,8.4vw,120px);margin:clamp(30px,4vw,48px) 0 clamp(18px,2.4vw,28px)}
+.axon-core{stroke:oklch(0.86 0.084 224.4 / .55);stroke-width:2}
+.hero-axon .sheaths rect{fill:oklch(0.86 0.084 224.4 / .16);stroke:var(--accent-2-lt);stroke-width:1.5}
+.hero-axon .lamellae path{stroke:oklch(0.86 0.084 224.4 / .32);stroke-width:1;fill:none}
+.pulse{fill:#fff} .pulse-halo{fill:oklch(0.86 0.084 224.4 / .3)}
+.motif-hop{animation:motif-hop 7.5s var(--ease) infinite}
+#hero-motif.paused .motif-hop{animation-play-state:paused}
+@keyframes motif-hop{
+  0%,9%{transform:translateX(-940px)} 14%,23%{transform:translateX(-752px)} 28%,37%{transform:translateX(-564px)}
+  42%,51%{transform:translateX(-376px)} 56%,65%{transform:translateX(-188px)} 70%,100%{transform:none}}
+.proofs{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line-d)}
+.proofs li{padding:20px 28px 0 0;display:grid;gap:8px;align-content:start}
+.proofs li+li{padding-left:28px;border-left:1px solid var(--line-d)}
+.proofs b{font:400 clamp(1.6rem,2.6vw,2.1rem)/1 var(--serif);color:#fff}
+.proofs span{font-size:.92rem;line-height:1.5;color:oklch(0.95 0.02 233.5)}
+
+/* full-bleed split, shared by sections 01, 03, 04 */
+section.ms,section.unbuzzd,section.fin{padding:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(86vh,760px)}
+.half{position:relative;min-width:0}
+.half-copy{display:flex;align-items:center;padding:clamp(56px,7vw,96px) clamp(22px,4.5vw,72px)}
+.half-in{max-width:540px;min-width:0;width:100%;margin-right:auto}
+.flip .half-in{margin-right:0;margin-left:auto}
+.half-copy h2{margin-bottom:18px}
+.half-copy p+p{margin-top:14px}
+
+/* 01: the tint field with the nerve-fibre cross-section */
+.field-tint{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:26px;padding:clamp(48px,6vw,80px) clamp(22px,4.5vw,64px)}
+.xsec{width:min(430px,86%);height:auto}
+.xs-ring{fill:none;stroke:var(--accent);stroke-width:7}
+.xs-axon{fill:var(--accent-ink)}
+.xs-gap{fill:none;stroke:var(--tint-2);stroke-width:12;stroke-linecap:butt}
+.big{display:grid;gap:8px;width:min(430px,100%)}
+.big b{font:400 clamp(3.2rem,7vw,5.4rem)/.95 var(--serif);color:var(--accent-ink);letter-spacing:-.02em}
+.big span{color:var(--text);font-size:1rem;line-height:1.5}
+.field-tint figcaption{font:400 .72rem/1.5 var(--mono);color:var(--text-mid);width:min(430px,100%)}
+
+/* 02: the signature path */
+.lucid-head{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
+.lucid h2{color:#fff}
+.lucid .lead{color:oklch(0.88 0.02 240)}
+.path{margin-top:clamp(36px,5vw,56px)}
+.path-axon{display:block;width:100%;height:auto}
+.path-axon .axon-core{stroke-width:3}
+.path-axon .sheaths rect{fill:var(--accent-2)}
+.sheath-open{fill:none;stroke:var(--accent-2-lt);stroke-width:2;stroke-dasharray:7 7}
+.nodes circle{fill:var(--accent-2-lt)}
+.motif-run{animation:motif-run 6s var(--ease) infinite}
+@keyframes motif-run{
+  0%,8%{transform:translateX(-1000px)} 14%,22%{transform:translateX(-800px)} 28%,36%{transform:translateX(-600px)}
+  42%,50%{transform:translateX(-400px)} 56%,64%{transform:translateX(-200px)} 70%,100%{transform:none}}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:14px}
+.steps li{display:grid;gap:6px;align-content:start;padding:14px 16px 0 0}
+.st-k{font:500 .66rem/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2)}
+.steps b{font-weight:600;color:#fff;font-size:1rem;line-height:1.3}
+.steps li>span:last-child{font-size:.86rem;line-height:1.5;color:oklch(0.86 0.02 240)}
+.steps .next .st-k{color:var(--accent-2-lt)}
+.steps .next b{text-decoration:underline dashed var(--accent-2-lt);text-underline-offset:5px}
+.synopsis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);margin-top:clamp(40px,5vw,60px)}
+.synopsis div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line-d)}
+.synopsis dt{font:500 .66rem/1.6 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-2-lt)}
+.synopsis dd{font-size:.94rem;line-height:1.55;color:oklch(0.9 0.015 240)}
+
+/* 03: unbuzzd product on a brand field */
+.photo-field{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:clamp(48px,6vw,80px) clamp(22px,4vw,56px);color:#fff;overflow:hidden}
+.photo-field img{width:min(560px,100%);height:auto;filter:drop-shadow(0 26px 30px oklch(0.15 0.04 248 / .45))}
+.royalty{display:flex;align-items:baseline;gap:14px;margin-top:4px}
+.royalty b{font:400 clamp(2.6rem,5vw,3.8rem)/1 var(--serif);color:#fff}
+.royalty span{font-size:.95rem;color:oklch(0.93 0.02 233.5);max-width:20ch;line-height:1.4}
+.photo-field figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px clamp(22px,4vw,56px);font:400 .68rem/1.4 var(--mono);color:oklch(0.88 0.02 233.5);background:linear-gradient(to top,oklch(0.18 0.046 248.3 / .6),oklch(0.18 0.046 248.3 / 0))}
+.unbuzzd .note{font-size:.9rem;color:var(--text-mid);padding-top:14px;border-top:1px solid var(--tint-2)}
+
+/* 04: three figures on the blue field, the table beside */
+.field-blue{display:flex;align-items:center;padding:clamp(48px,6vw,88px) clamp(22px,4.5vw,72px);padding-left:max(22px,calc((100vw - var(--wrap)) / 2))}
+.figs{list-style:none;display:grid;gap:0;width:100%;max-width:460px}
+.figs li{display:grid;gap:8px;padding:24px 0;border-top:1px solid oklch(0.98 0.011 233.5 / .24)}
+.figs li:first-child{border-top:0;padding-top:0}
+.figs b{font:400 clamp(2.4rem,4.6vw,3.6rem)/1 var(--serif);color:#fff;letter-spacing:-.015em}
+.figs span{color:oklch(0.97 0.008 233.5);font-size:.95rem;line-height:1.5}
+.fin .table-scroll{margin-top:24px}
+table.fin th[scope=row]{font-weight:500;color:var(--text)}
+table.fin thead th.num{text-align:right}
+.tnote{margin-top:14px;font-size:.84rem;line-height:1.6;color:var(--text-mid)}
+
+/* 05: people */
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.team-head{grid-row:span 2;align-self:center;padding-right:clamp(0px,2vw,24px)}
+.team-head h2{margin-bottom:14px}
+.team-head p:not(.runhead){color:var(--text-mid);font-size:.92rem}
+.person{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:start;padding:22px;background:var(--card);border:1px solid var(--tint-2);border-radius:12px;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.person:hover{transform:translateY(-2px);box-shadow:0 14px 30px oklch(0.3 0.04 248 / .08)}
+.person img{width:92px;height:92px;border-radius:50%;object-fit:cover;background:var(--tint)}
+.person h3{font:600 1.02rem/1.3 var(--sans);color:var(--ink)}
+.role{font:500 .64rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin:4px 0 8px}
+.person p:last-child{font-size:.9rem;line-height:1.55;color:var(--text-mid)}
+
+/* 06: investors */
+.inv-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,88px)}
+.investors h2{margin-bottom:26px}
+.act-list{list-style:none;display:grid;gap:12px;max-width:360px}
+.act-list .btn{width:100%;justify-content:space-between}
+.contact{margin-top:28px;font-size:.92rem;line-height:1.7;color:oklch(0.88 0.02 240)}
+.contact a{color:var(--accent-2-lt);text-decoration:underline;text-underline-offset:3px}
+.news-h{font:500 .68rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2-lt);padding-bottom:14px}
+.news-list{list-style:none}
+.news-list li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:20px;padding:16px 0;border-top:1px solid var(--line-d)}
+.news-list time{font:500 .72rem/1.7 var(--mono);color:var(--accent-2)}
+.news-list a{color:#fff;line-height:1.5;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .2s var(--ease)}
+.news-list a:hover{text-decoration-color:var(--accent-2-lt)}
+
+/* footer */
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px 40px;padding-bottom:28px;border-bottom:1px solid var(--line-d)}
+.foot-logo{height:42px;width:auto}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.86rem}
+.footer-links a{color:oklch(0.9 0.02 240);text-decoration:underline;text-underline-offset:3px}
+.sources-wrap{padding-top:26px}
+.sources-h{font:500 .72rem/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-2-lt);margin:0 0 10px}
+.sources{padding-left:22px;font-size:.78rem;line-height:1.6;color:oklch(0.8 0.02 240);display:grid;gap:4px;max-width:112ch}
+.sources a{color:oklch(0.94 0.015 233.5);text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .contents{display:none}
+  .proofs{grid-template-columns:minmax(0,1fr)}
+  .proofs li,.proofs li+li{padding:16px 0;border-left:0;border-top:1px solid var(--line-d)}
+  .proofs li:first-child{border-top:0}
+  .split{grid-template-columns:minmax(0,1fr);min-height:0}
+  .flip .photo-field{order:-1}
+  .half-in,.flip .half-in{margin:0;max-width:none}
+  .field-tint,.field-blue{padding:48px 22px}
+  .lucid-head{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .steps li{grid-template-columns:96px minmax(0,1fr);gap:4px 14px;padding:14px 0;border-top:1px solid var(--line-d)}
+  .steps li>b,.steps li>span:last-child{grid-column:2}
+  .steps .st-k{grid-row:span 2}
+  .synopsis{grid-template-columns:minmax(0,1fr)}
+  .team-grid{grid-template-columns:minmax(0,1fr)}
+  .team-head{grid-row:auto}
+  .inv-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .synopsis div{grid-template-columns:minmax(0,1fr);gap:6px}
+  .news-list li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .news-list a{display:block;min-height:44px}
+  .xsec{width:min(220px,60%)}
+  .person{grid-template-columns:72px minmax(0,1fr);padding:18px}
+  .person img{width:72px;height:72px}
+  .photo-field img{width:min(380px,100%)}
+}
+
+/* the half-width column is ~524px at 1280: let the table fit instead of scrolling */
+table.fin{min-width:460px}
+table.fin th,table.fin td{padding:14px 16px}
+.sources-fpi{margin:18px 0 0;max-width:76ch;font-size:.84rem;line-height:1.6;color:oklch(0.86 0.02 248.3)}
+.sources-fpi a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* mc:surface */
+/* Surface system, derived from the signature: the myelin sheath. Two shapes carry every band:
+   the INTERNODE ROW (a dashed line: 34px sheath, 12px node gap, the axon of section 02 at small size)
+   and the LAMELLAE (concentric rings: the cross-section of section 01). Polarity per stock:
+   white stock  - a printed internode row along the head + accent hairline trims 11px inside each edge; the tint wash is
+                  listed FIRST (on top) and the ink after it (under), so the darkest composite is pure --tint.
+   tint stock   - BLIND WHITE internode rows on a 28px rhythm (white raises contrast on a tint) + white head sheen.
+   dark stocks  - NEGATIVE internode rows (white, very low alpha) + trims; the drench hero is a blue-to-navy field.
+   fields       - lamella rings centred behind the drawing or product, never behind text runs.
+   No pattern sits behind the table (.table-scroll keeps --card). */
+:root{
+  --sheath-ink:oklch(0.46 0.095 233.5 / .16);
+  --sheath-blind:oklch(1 0 0 / .55);
+  --sheath-neg:oklch(0.98 0.011 233.5 / .055);
+  --ring-blind:oklch(1 0 0 / .5);
+  --ring-neg:oklch(0.98 0.011 233.5 / .07);
+}
+
+/* white stock (sections 01 copy half, 04 copy half) */
+.sec-white{
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(to bottom,var(--tint) 0,oklch(0.99 0.004 248.3 / 0) 240px),
+    repeating-linear-gradient(to right,var(--sheath-ink) 0 34px,transparent 34px 46px),
+    linear-gradient(var(--sheet-edge),var(--sheet-edge)),
+    linear-gradient(var(--sheet-edge),var(--sheet-edge));
+  background-size:100% 100%,100% 3px,1px 100%,1px 100%;
+  background-position:0 0,0 14px,11px 0,calc(100% - 11px) 0;
+  background-repeat:no-repeat}
+
+/* tint stock (sections 03, 05): BLIND WHITE internode rows on a 28px rhythm. Layer order, top first:
+   head sheen, then a --tint mask that covers 26 of every 28px, then the dashed white row it reveals. */
+.sec-tint{
+  background-color:var(--tint);
+  background-image:
+    linear-gradient(to bottom,oklch(1 0 0 / .55) 0,oklch(1 0 0 / 0) 220px),
+    linear-gradient(to bottom,var(--tint) 0 26px,transparent 26px 28px),
+    repeating-linear-gradient(to right,var(--sheath-blind) 0 34px,transparent 34px 46px);
+  background-size:100% 100%,100% 28px,100% 100%;
+  background-repeat:no-repeat,repeat,no-repeat}
+
+/* dark stock (section 02, section 06): negative internode rows + trims */
+.sec-dark{
+  background-color:var(--deep);
+  background-image:
+    radial-gradient(ellipse 60% 70% at 100% 0,oklch(0.46 0.086 224.4 / .28),transparent 70%),
+    repeating-linear-gradient(to right,var(--sheath-neg) 0 34px,transparent 34px 46px),
+    linear-gradient(var(--line-d),var(--line-d)),
+    linear-gradient(var(--line-d),var(--line-d));
+  background-size:100% 100%,100% 2px,1px 100%,1px 100%;
+  background-position:0 0,0 18px,11px 0,calc(100% - 11px) 0;
+  background-repeat:no-repeat}
+
+/* the drench: hero only, blue ink into navy */
+.sec-dark.sec-drench{
+  background-color:var(--accent-ink-d);
+  background-image:
+    radial-gradient(ellipse 55% 80% at 92% 8%,oklch(0.696 0.105 224.4 / .26),transparent 70%),
+    radial-gradient(ellipse 50% 60% at 6% 100%,oklch(0.25 0.058 248.3 / .75),transparent 70%),
+    linear-gradient(165deg,var(--accent-ink) 0,var(--accent-ink-d) 55%,var(--deep) 100%);
+  background-size:100% 100%;background-repeat:no-repeat}
+
+/* fields: lamella rings behind the drawing / product only */
+.field-tint{
+  background-color:var(--tint-2);
+  background-image:repeating-radial-gradient(circle at 70% 50%,var(--ring-blind) 0 1px,transparent 1px 18px)}
+.photo-field{
+  background-color:var(--accent-ink-d);
+  background-image:
+    repeating-radial-gradient(circle at 50% 46%,var(--ring-neg) 0 1px,transparent 1px 20px),
+    linear-gradient(170deg,var(--accent-ink) 0,var(--deep) 100%)}
+.field-blue{
+  background-color:var(--accent-ink);
+  background-image:
+    repeating-radial-gradient(circle at 100% 100%,var(--ring-neg) 0 1px,transparent 1px 22px),
+    linear-gradient(200deg,var(--accent-ink) 0,var(--accent-ink-d) 100%)}
+
+.table-scroll{background:var(--card)}
+@media print{
+  .sec-white,.sec-tint,.sec-dark,.field-tint,.photo-field,.field-blue{background-image:none}
+  .sec-drench,.field-blue,.photo-field{background-color:var(--deep)!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sec-drench *,.field-blue *,.photo-field *{color:#fff!important}
+}
+@media (forced-colors:active){
+  /* background-image is dropped; the solid background-color on each band and field carries the page */
+  .sec-drench,.field-blue,.photo-field{forced-color-adjust:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="concept-note">Independent design concept. Not affiliated with Quantum BioPharma Ltd. Official investor relations: <a href="https://www.quantumbiopharma.com/investors" target="_blank" rel="noopener">quantumbiopharma.com/investors</a></div>
+
+<header class="site-nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="#main"><span class="nav-logo"><img src="img/logo.svg" alt="Quantum BioPharma" width="933" height="244"></span><span class="nav-tick">Nasdaq: QNTM</span></a>
+    <nav aria-label="Primary">
+      <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#ms">MS</a></li>
+        <li><a href="#lucid">Lucid-MS</a></li>
+        <li><a href="#unbuzzd">unbuzzd</a></li>
+        <li><a href="#financials">Financials</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#investors">Investors</a></li>
+        <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001771885&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings</a></li>
+        <li><a class="btn btn-primary" href="https://irp.cdn-website.com/b4d0784e/files/uploaded/20260903_QNTM_Presentation-2.pdf" target="_blank" rel="noopener">Presentation <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section id="top" class="hero sec-dark sec-drench">
+  <div class="wrap">
+    <p class="runhead reveal"><span>Nasdaq: QNTM</span><span>Investor summary</span><span>December 2026</span></p>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Clinical-stage biopharma &middot; Toronto</p>
+        <h1 class="reveal" style="--d:.06s">Advancing Lucid-MS, a first-in-class approach to demyelination in MS</h1>
+        <p class="lead reveal" style="--d:.12s">Quantum BioPharma is advancing innovative therapies for neurodegenerative disorders. The FDA cleared its application to start a Phase 2 trial of Lucid-MS in progressive multiple sclerosis in August 2026,<sup class="fn"><a href="#fn-1" id="fr-1">1</a></sup> and formal study start-up began in October under an agreement with the clinical research business of Thermo Fisher Scientific.<sup class="fn"><a href="#fn-2" id="fr-2">2</a></sup></p>
+        <div class="hero-cta reveal" style="--d:.18s">
+          <a class="btn btn-light" href="https://irp.cdn-website.com/b4d0784e/files/uploaded/20260903_QNTM_Presentation-2.pdf" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a>
+          <a class="btn btn-ghost-light" href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007414/exh_991.htm" target="_blank" rel="noopener">Explore Quarterly Results</a>
+        </div>
+      </div>
+      <nav class="contents reveal" style="--d:.2s" aria-label="On this page">
+        <p class="contents-h">Contents</p>
+        <ol>
+          <li><a href="#ms"><span>01</span>Multiple sclerosis</a></li>
+          <li><a href="#lucid"><span>02</span>Lucid-MS</a></li>
+          <li><a href="#unbuzzd"><span>03</span>unbuzzd</a></li>
+          <li><a href="#financials"><span>04</span>Financial position</a></li>
+          <li><a href="#team"><span>05</span>Leadership</a></li>
+          <li><a href="#investors"><span>06</span>Investor information</a></li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+  <svg id="hero-motif" class="hero-axon" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+    <line class="axon-core" x1="0" y1="60" x2="1440" y2="60"/>
+    <g class="sheaths">
+      <rect x="-60" y="44" width="164" height="32" rx="16"/>
+      <rect x="128" y="44" width="164" height="32" rx="16"/>
+      <rect x="316" y="44" width="164" height="32" rx="16"/>
+      <rect x="504" y="44" width="164" height="32" rx="16"/>
+      <rect x="692" y="44" width="164" height="32" rx="16"/>
+      <rect x="880" y="44" width="164" height="32" rx="16"/>
+      <rect x="1068" y="44" width="164" height="32" rx="16"/>
+      <rect x="1256" y="44" width="164" height="32" rx="16"/>
+    </g>
+    <g class="lamellae">
+      <path d="M-44 52H88M-44 60H88M-44 68H88M144 52H276M144 60H276M144 68H276M332 52H464M332 60H464M332 68H464M520 52H652M520 60H652M520 68H652M708 52H840M708 60H840M708 68H840M896 52H1028M896 60H1028M896 68H1028M1084 52H1216M1084 60H1216M1084 68H1216M1272 52H1404M1272 60H1404M1272 68H1404"/>
+    </g>
+    <g class="motif-hop"><circle class="pulse-halo" cx="1056" cy="60" r="15"/><circle class="pulse" cx="1056" cy="60" r="6"/></g>
+  </svg>
+  <div class="wrap">
+    <ul class="proofs reveal" style="--d:.24s">
+      <li><b>Aug 2026</b><span>FDA clearance to proceed with a randomized, double-blind, placebo-controlled Phase 2 of Lucid-MS<sup class="fn"><a href="#fn-1">1</a></sup></span></li>
+      <li><b>US$12.22M</b><span>in cash and digital assets at September 30, 2026<sup class="fn"><a href="#fn-3" id="fr-3">3</a></sup></span></li>
+      <li><b>2</b><span>Phase 1 studies completed, single and multiple ascending dose<sup class="fn"><a href="#fn-4" id="fr-4">4</a></sup><sup class="fn sep"><a href="#fn-5" id="fr-5">5</a></sup></span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="ms" class="sec-white ms">
+  <div class="split">
+    <figure class="half field-tint reveal">
+      <svg class="xsec" viewBox="0 0 320 320" role="img" aria-label="Cross-section of a nerve fibre: the axon at the centre, wrapped in layers of myelin" focusable="false">
+        <circle class="xs-ring" cx="160" cy="160" r="150"/>
+        <circle class="xs-ring" cx="160" cy="160" r="134"/>
+        <circle class="xs-ring" cx="160" cy="160" r="118"/>
+        <circle class="xs-ring" cx="160" cy="160" r="102"/>
+        <circle class="xs-ring" cx="160" cy="160" r="86"/>
+        <circle class="xs-ring" cx="160" cy="160" r="70"/>
+        <circle class="xs-axon" cx="160" cy="160" r="52"/>
+        <path class="xs-gap" d="M160 10A150 150 0 0 1 290 85"/>
+        <path class="xs-gap" d="M160 26A134 134 0 0 1 276 93"/>
+      </svg>
+      <p class="big"><b>2.8M</b><span>people live with multiple sclerosis worldwide, close to 1 million of them in the United States<sup class="fn"><a href="#fn-5">5</a></sup></span></p>
+      <figcaption>A nerve fibre in cross-section: the axon wrapped in layers of myelin. In MS the sheath is destroyed (open arcs).</figcaption>
+    </figure>
+    <div class="half half-copy">
+      <div class="half-in">
+        <p class="runhead runhead-ink reveal"><span>&sect; 01</span><span>Multiple sclerosis</span></p>
+        <h2 class="reveal">Myelin loss drives MS. Lucid-MS is designed to protect it.</h2>
+        <p class="reveal" style="--d:.06s">MS is a demyelinating disease: the immune system destroys myelin, the sheath that speeds signals along nerve fibres, causing vision loss, pain, fatigue and impaired coordination. Current therapies help reduce relapses, but they are not as effective at slowing progression or reversing damage over time.<sup class="fn"><a href="#fn-5">5</a></sup></p>
+        <p class="reveal" style="--d:.1s">Most existing therapies modulate the immune system. Lucid-MS, a patented new chemical entity, is designed to provide neuroprotection through the inhibition of demyelination, targeting the neurodegeneration behind disability progression.<sup class="fn"><a href="#fn-6" id="fr-6">6</a></sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="lucid" class="sec-dark lucid">
+  <div class="wrap">
+    <div class="lucid-head">
+      <div>
+        <p class="runhead reveal"><span>&sect; 02</span><span>Lucid-MS (Lucid-21-302)</span></p>
+        <h2 class="reveal">From discovery at University Health Network to a Phase 2 in progressive MS</h2>
+      </div>
+      <p class="lead reveal" style="--d:.06s">Each sheath on the line below is a step Lucid-MS has completed. The open segment is the Phase 2 trial now in study start-up.</p>
+    </div>
+    <figure class="path reveal" style="--d:.1s" data-viz>
+      <svg class="path-axon" viewBox="0 0 1200 84" role="img" aria-label="The Lucid-MS development path drawn as a nerve fibre: five sheathed segments for discovery, preclinical studies, Phase 1, IND clearance and study start-up, then an open segment for the Phase 2 trial" focusable="false">
+        <line class="axon-core" x1="0" y1="42" x2="1200" y2="42"/>
+        <g class="sheaths">
+          <rect x="14" y="24" width="172" height="36" rx="18"/>
+          <rect x="214" y="24" width="172" height="36" rx="18"/>
+          <rect x="414" y="24" width="172" height="36" rx="18"/>
+          <rect x="614" y="24" width="172" height="36" rx="18"/>
+          <rect x="814" y="24" width="172" height="36" rx="18"/>
+        </g>
+        <rect class="sheath-open" x="1014" y="24" width="172" height="36" rx="18"/>
+        <g class="nodes"><circle cx="200" cy="42" r="4"/><circle cx="400" cy="42" r="4"/><circle cx="600" cy="42" r="4"/><circle cx="800" cy="42" r="4"/><circle cx="1000" cy="42" r="4"/></g>
+        <g class="motif-run"><circle class="pulse-halo" cx="1000" cy="42" r="16"/><circle class="pulse" cx="1000" cy="42" r="7"/></g>
+      </svg>
+      <ol class="steps">
+        <li><span class="st-k">Discovery</span><b>New chemical entity</b><span>Discovered by Dr. Lakshmi Kotra and team at University Health Network<sup class="fn"><a href="#fn-5">5</a></sup></span></li>
+        <li><span class="st-k">Preclinical</span><b>Mouse models of MS</b><span>Accelerated functional recovery, preserved myelin and reduced axonal degeneration<sup class="fn"><a href="#fn-5">5</a></sup></span></li>
+        <li><span class="st-k">Phase 1</span><b>SAD and MAD completed</b><span>The MAD clinical study report, announced Aug 2025, found it safe and well tolerated in healthy participants<sup class="fn"><a href="#fn-4">4</a></sup></span></li>
+        <li><span class="st-k">IND</span><b>Cleared Aug 2026</b><span>Submitted to the FDA in March 2026, including the Phase 2 design; clearance announced Aug 10, 2026<sup class="fn"><a href="#fn-7" id="fr-7">7</a></sup><sup class="fn sep"><a href="#fn-1">1</a></sup></span></li>
+        <li><span class="st-k">Start-up</span><b>Signed Oct 6, 2026</b><span>Study Start-Up Agreement with Thermo Fisher Scientific's clinical research business<sup class="fn"><a href="#fn-2">2</a></sup></span></li>
+        <li class="next"><span class="st-k">Phase 2</span><b>Progressive MS</b><span>The September 2026 presentation targets a start in winter 2026-27<sup class="fn"><a href="#fn-5">5</a></sup></span></li>
+      </ol>
+    </figure>
+    <dl class="synopsis reveal">
+      <div><dt>Phase 2 design</dt><dd>Randomized, double-blind and placebo-controlled, evaluating efficacy, safety and tolerability in people with progressive MS<sup class="fn"><a href="#fn-3">3</a></sup></dd></div>
+      <div><dt>Principal investigator</dt><dd>Dr. Salvatore Napoli, MD, President and Medical Director of the Neurology Center of New England, appointed in March 2026<sup class="fn"><a href="#fn-8" id="fr-8">8</a></sup></dd></div>
+      <div><dt>Imaging study</dt><dd>A PET technique for tracking demyelination, run with Massachusetts General Hospital, reached its enrolment midpoint, announced May 18, 2026<sup class="fn"><a href="#fn-9" id="fr-9">9</a></sup></dd></div>
+      <div><dt>Rights</dt><dd>Exclusive license from University Health Network to the patents behind Lucid-MS<sup class="fn"><a href="#fn-4">4</a></sup></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="unbuzzd" class="sec-tint unbuzzd">
+  <div class="split flip">
+    <div class="half half-copy">
+      <div class="half-in">
+        <p class="runhead runhead-ink reveal"><span>&sect; 03</span><span>unbuzzd and REKVRY</span></p>
+        <h2 class="reveal">A royalty on a consumer product, with the medical rights kept in-house</h2>
+        <p class="reveal" style="--d:.06s">unbuzzd is a dietary supplement developed by Quantum's scientists to help the body metabolise alcohol.<sup class="fn"><a href="#fn-10">10</a></sup> Licensee Unbuzzd Wellness Inc. holds an exclusive, perpetual license for the consumer market. Quantum is entitled to a 7% royalty on unbuzzd sales until payments reach US$250 million, then 3% in perpetuity, and held 19.87% of Unbuzzd Wellness as of November 12, 2026.<sup class="fn"><a href="#fn-5">5</a></sup><sup class="fn sep"><a href="#fn-3">3</a></sup></p>
+        <p class="reveal" style="--d:.1s">Its double-blind, randomized, placebo-controlled crossover trial (NCT06505239) was published in a peer-reviewed journal, announced March 2026. Participants who took unbuzzd after drinking reduced their blood alcohol concentration faster, with fewer symptoms of intoxication, impairment and hangover. The results were statistically significant against placebo.<sup class="fn"><a href="#fn-10" id="fr-10">10</a></sup></p>
+        <p class="reveal note" style="--d:.14s">Quantum retains 100% of the rights to pharmaceutical and medical uses, where it is developing REKVRY for hospital and emergency settings.<sup class="fn"><a href="#fn-5">5</a></sup> unbuzzd is a dietary supplement; statements about it have not been evaluated by the FDA.</p>
+      </div>
+    </div>
+    <figure class="half photo-field reveal">
+      <img src="img/unbuzzd-can.png" width="670" height="447" alt="A green can of unbuzzd, Clear-Eyed Citrus flavour" loading="lazy">
+      <p class="royalty"><b>7%</b><span>royalty on unbuzzd sales, to US$250M</span></p>
+      <figcaption>unbuzzd, as shown on quantumbiopharma.com</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="financials" class="sec-white fin">
+  <div class="split">
+    <div class="half field-blue reveal">
+      <ul class="figs">
+        <li><b>US$12.22M</b><span>cash and digital assets at September 30, 2026, up from US$4.12M at December 31, 2025, excluding restricted digital assets then<sup class="fn"><a href="#fn-3">3</a></sup></span></li>
+        <li><b>+91%</b><span>shareholders' equity to US$9.77M over the first nine months of 2026<sup class="fn"><a href="#fn-3">3</a></sup></span></li>
+        <li><b>&minus;32%</b><span>operating expenses, first nine months of 2026 against the same period of 2025<sup class="fn"><a href="#fn-3">3</a></sup></span></li>
+      </ul>
+    </div>
+    <div class="half half-copy">
+      <div class="half-in">
+        <p class="runhead runhead-ink reveal"><span>&sect; 04</span><span>Financial position</span></p>
+        <h2 class="reveal">Working capital for the next twelve months of planned operations</h2>
+        <p class="reveal" style="--d:.06s">Management concluded that working capital of US$5.47M at September 30, 2026 is sufficient to carry out its planned operations over the next twelve months.<sup class="fn"><a href="#fn-11" id="fr-11">11</a></sup> On December 4, 2026 it closed a US$1.73M first tranche of a secured convertible debenture offering of up to US$3M.<sup class="fn"><a href="#fn-12" id="fr-12">12</a></sup></p>
+        <div class="table-scroll reveal" style="--d:.1s">
+          <table class="fin">
+            <caption>Financial position, US$ (Sep 30, 2026 unaudited; Dec 31, 2025 audited)</caption>
+            <thead><tr><th scope="col">As at</th><th scope="col" class="num">Sep 30, 2026</th><th scope="col" class="num">Dec 31, 2025</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Cash and cash equivalents</th><td class="num">$3.56M</td><td class="num">$1.91M</td></tr>
+              <tr><th scope="row">Digital assets</th><td class="num">$8.66M</td><td class="num">$3.82M*</td></tr>
+              <tr><th scope="row">Total assets</th><td class="num">$17.33M</td><td class="num">$11.16M</td></tr>
+              <tr><th scope="row">Shareholders' equity</th><td class="num">$9.77M</td><td class="num">$5.10M</td></tr>
+              <tr><th scope="row">Working capital, per MD&amp;A</th><td class="num">$5.47M</td><td class="num">$0.42M</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tnote reveal">*Includes $1.60M restricted at December 31, 2025. Net loss for the nine months was US$17.32M, against US$23.25M a year earlier, and includes non-cash items. 8,762,496 Class B Subordinate Voting Shares were outstanding at the date of the third-quarter MD&amp;A.<sup class="fn"><a href="#fn-11">11</a></sup></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="sec-tint team">
+  <div class="wrap team-grid">
+    <div class="team-head">
+      <p class="runhead runhead-ink reveal"><span>&sect; 05</span><span>Leadership</span></p>
+      <h2 class="reveal">The team taking Lucid-MS into Phase 2</h2>
+      <p class="reveal" style="--d:.06s">The scientist who led Lucid-MS discovery, a Stanford-trained clinician and a former Ontario Minister of Health, alongside the company's founder.<sup class="fn"><a href="#fn-13" id="fr-13">13</a></sup><sup class="fn sep"><a href="#fn-5">5</a></sup></p>
+    </div>
+    <article class="person reveal" style="--d:.04s">
+      <img src="img/zeeshan-saeed.png" width="300" height="300" alt="Zeeshan Saeed" loading="lazy">
+      <div><h3>Zeeshan Saeed</h3><p class="role">Founder, CEO and Executive Co-Chairman</p><p>Helped secure the company's initial seed capital and take it public.</p></div>
+    </article>
+    <article class="person reveal" style="--d:.08s">
+      <img src="img/andrzej-chruscinski.png" width="489" height="489" alt="Dr. Andrzej Chruscinski" loading="lazy">
+      <div><h3>Dr. Andrzej Chruscinski, MD, PhD</h3><p class="role">President of Clinical Affairs</p><p>Leads the clinical programs. MD and PhD from Stanford University; board-certified cardiologist.</p></div>
+    </article>
+    <article class="person reveal" style="--d:.12s">
+      <img src="img/lakshmi-kotra.png" width="300" height="300" alt="Dr. Lakshmi P. Kotra" loading="lazy">
+      <div><h3>Dr. Lakshmi P. Kotra, PhD</h3><p class="role">Senior Advisor</p><p>Led the team that discovered Lucid-MS. Professor of Medicinal Chemistry, University of Toronto; Julia Levy Award, 2021.</p></div>
+    </article>
+    <article class="person reveal" style="--d:.16s">
+      <img src="img/eric-hoskins.png" width="300" height="300" alt="Dr. Eric Hoskins" loading="lazy">
+      <div><h3>Dr. Eric Hoskins</h3><p class="role">Director</p><p>Former Ontario Minister of Health and former Chair of the Federal Advisory Council on the Implementation of National Pharmacare.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="investors" class="sec-dark investors">
+  <div class="wrap inv-grid">
+    <div class="inv-actions">
+      <p class="runhead reveal"><span>&sect; 06</span><span>Investor information</span></p>
+      <h2 class="reveal">Go deeper with Quantum BioPharma</h2>
+      <ul class="act-list reveal" style="--d:.06s">
+        <li><a class="btn btn-light" href="https://irp.cdn-website.com/b4d0784e/files/uploaded/20260903_QNTM_Presentation-2.pdf" target="_blank" rel="noopener">View Investor Presentation <span class="arw" aria-hidden="true">&rarr;</span></a></li>
+        <li><a class="btn btn-ghost-light" href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007414/exh_991.htm" target="_blank" rel="noopener">Explore Quarterly Results</a></li>
+        <li><a class="btn btn-ghost-light" href="https://www.quantumbiopharma.com/email-alerts?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=quantumbiopharma-ir-2026-12&amp;utm_content=investors" target="_blank" rel="noopener">Sign up for email alerts</a></li>
+      </ul>
+      <p class="contact reveal" style="--d:.1s">Investor relations: <a href="mailto:ir@quantumbiopharma.com">ir@quantumbiopharma.com</a><br>1 Adelaide Street East, Suite 801, Toronto, Ontario</p>
+    </div>
+    <div class="news">
+      <p class="news-h reveal">Recent news</p>
+      <ol class="news-list">
+        <li class="reveal"><time datetime="2026-12-04">Dec 4, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007928/exh_991.htm" target="_blank" rel="noopener">Private placement of secured convertible debenture units, first tranche of US$1.73M closed</a></li>
+        <li class="reveal" style="--d:.04s"><time datetime="2026-11-13">Nov 13, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007414/exh_991.htm" target="_blank" rel="noopener">Third-quarter 2026 results: shareholders' equity up 91% as the Lucid-MS Phase 2 enters study start-up</a></li>
+        <li class="reveal" style="--d:.08s"><time datetime="2026-10-06">Oct 6, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326006429/exh_991.htm" target="_blank" rel="noopener">Contract with Thermo Fisher Scientific's clinical research business to implement the Phase 2 Lucid-MS trial</a></li>
+        <li class="reveal" style="--d:.12s"><time datetime="2026-08-10">Aug 10, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326005370/exh_991.htm" target="_blank" rel="noopener">FDA clearance to proceed with the Lucid-MS Phase 2 trial in progressive multiple sclerosis</a></li>
+        <li class="reveal" style="--d:.16s"><time datetime="2026-05-18">May 18, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326003495/exh_991.htm" target="_blank" rel="noopener">Imaging study with Massachusetts General Hospital reaches its enrolment midpoint</a></li>
+        <li class="reveal" style="--d:.2s"><time datetime="2026-03-23">Mar 23, 2026</time><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326001840/exh_991.htm" target="_blank" rel="noopener">Peer-reviewed publication of the unbuzzd clinical trial</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+<div class="foot-top">
+  <img class="foot-logo" src="img/logo-white.svg" width="933" height="244" alt="Quantum BioPharma">
+  <p class="footer-links"><a href="https://www.quantumbiopharma.com/investors?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=quantumbiopharma-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">Official investor relations</a><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001771885&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR</a><a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007414/0001171843-26-007414-index.htm" target="_blank" rel="noopener">Q3 2026 results (Form 6-K)</a><a href="https://www.quantumbiopharma.com/?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=quantumbiopharma-ir-2026-12&amp;utm_content=footer" target="_blank" rel="noopener">quantumbiopharma.com</a></p>
+</div>
+<div class="sources-wrap">
+<p class="sources-h">Sources</p>
+<ol class="sources">
+  <li id="fn-1">Release filed on <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326005370/0001171843-26-005370-index.htm" target="_blank" rel="noopener">Form 6-K on Aug 10, 2026</a>, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326005370/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma Receives United States FDA Clearance To Proceed with Lucid-MS Phase 2 Trial in Progressive Multiple Sclerosis&rdquo; (IND clearance, Phase 2 design, first-in-class wording)</li>
+  <li id="fn-2">Release filed on <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326006429/0001171843-26-006429-index.htm" target="_blank" rel="noopener">Form 6-K on Oct 6, 2026</a>, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326006429/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma Signs Contract with Thermo Fisher Scientific&rsquo;s Clinical Research Business to Implement Phase 2 Lucid-MS Trial in Multiple Sclerosis&rdquo;</li>
+  <li id="fn-3">Release filed on <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007414/0001171843-26-007414-index.htm" target="_blank" rel="noopener">Form 6-K on Nov 13, 2026</a>, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007414/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: third-quarter 2026 results (cash and digital assets, shareholders' equity, operating expenses, Phase 2 design and study start-up)</li>
+  <li id="fn-4">Annual report on <a href="https://www.sec.gov/Archives/edgar/data/1771885/000118518526001069/qntm20f123125.htm" target="_blank" rel="noopener">Form 20-F for the year ended Dec 31, 2025</a>, filed Mar 26, 2026: the Phase 1 MAD clinical study report announced Aug 5, 2025, the University Health Network license, the Massachusetts General Hospital study agreement of Mar 31, 2025</li>
+  <li id="fn-5"><a href="https://irp.cdn-website.com/b4d0784e/files/uploaded/20260903_QNTM_Presentation-2.pdf" target="_blank" rel="noopener">Quantum BioPharma investor presentation, September 2026</a>: MS prevalence (citing the Atlas of MS, 3rd edition, 2020, and the National Multiple Sclerosis Society), current therapies (citing Sharmin et al., Eur J Neurol, 2022), Lucid-MS discovery, preclinical results and Phase 1 studies, Phase 2 timing, unbuzzd license, royalty and equity terms, REKVRY, leadership</li>
+  <li id="fn-6">Release filed on Form 6-K on Sep 15, 2026, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326006047/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma to Attend the ArcStone-Kingswood Growth Summit 2026 in Toronto&rdquo; (description of Lucid-MS and its approach)</li>
+  <li id="fn-7">Release filed on Form 6-K on Apr 1, 2026, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326002144/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma Submits Investigational New Drug (IND) Application to United States Food and Drug Administration (FDA) for Lucid-MS Phase Two Clinical Trial in Multiple Sclerosis&rdquo;</li>
+  <li id="fn-8">Release filed on Form 6-K on Mar 26, 2026, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326001926/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum Biopharma Announces Appointment of Principal Investigator for Planned Phase 2 Clinical Trial of Lucid-21-302 (Lucid-MS) in Multiple Sclerosis&rdquo;</li>
+  <li id="fn-9">Release filed on Form 6-K on May 18, 2026, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326003495/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma Reaches Key Midpoint Milestone in Groundbreaking Imaging Study with Massachusetts General Hospital&rdquo;</li>
+  <li id="fn-10">Release filed on Form 6-K on Mar 23, 2026, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326001840/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma Announces Peer-Reviewed Journal Publication of Groundbreaking Clinical Trial With Unbuzzd&rdquo; (World Journal of Pharmaceutical and Medical Research, 2026, vol. 12, issue 3)</li>
+  <li id="fn-11">Interim report filed on <a href="https://www.sec.gov/Archives/edgar/data/1771885/000118518526005323/0001185185-26-005323-index.htm" target="_blank" rel="noopener">Form 6-K on Nov 12, 2026</a>: unaudited condensed consolidated interim financial statements for the quarter ended Sep 30, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1771885/000118518526005323/qntmex99-1.htm" target="_blank" rel="noopener">Exhibit 99.1</a>) and MD&amp;A (<a href="https://www.sec.gov/Archives/edgar/data/1771885/000118518526005323/qntmex99-2.htm" target="_blank" rel="noopener">Exhibit 99.2</a>: working capital and twelve-month assessment, net loss, outstanding share data)</li>
+  <li id="fn-12">Release filed on <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007928/0001171843-26-007928-index.htm" target="_blank" rel="noopener">Form 6-K on Dec 7, 2026</a>, <a href="https://www.sec.gov/Archives/edgar/data/1771885/000117184326007928/exh_991.htm" target="_blank" rel="noopener">Exhibit 99.1</a>: &ldquo;Quantum BioPharma Announces Private Placement of Secured Convertible Debenture Units for Gross Proceeds of up to US$3 Million and Closing of Initial Tranche&rdquo; (dated Dec 4, 2026)</li>
+  <li id="fn-13">Leadership biographies on the company's <a href="https://www.quantumbiopharma.com/team?utm_source=mediaconsole&amp;utm_medium=landing-page&amp;utm_campaign=quantumbiopharma-ir-2026-12&amp;utm_content=sources" target="_blank" rel="noopener">team page</a>, read Dec 8, 2026; headshots and the unbuzzd product image as shown on quantumbiopharma.com</li>
+</ol>
+<p class="sources-fpi">Quantum BioPharma is a foreign private issuer and files no Forms 10-K or 10-Q. For the full discussion of risk factors referred to below, read its most recent <a href="https://www.sec.gov/Archives/edgar/data/1771885/000118518526001069/qntm20f123125.htm" target="_blank" rel="noopener">annual report on Form 20-F</a> and its later reports on Form 6-K.</p>
+</div>
+    <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official Quantum BioPharma investor relations website. It is not affiliated with, endorsed by, or maintained by Quantum BioPharma Ltd. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://www.quantumbiopharma.com/investors">quantumbiopharma.com/investors</a>.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the timing, design, cost and results of the planned Phase 2 clinical trial of Lucid-MS (Lucid-21-302) in progressive multiple sclerosis, which has not yet begun enrolling patients; the company's dependence on its exclusive license from University Health Network for Lucid-MS; its history of net losses and need to raise additional capital, including through convertible debentures, warrants and at-the-market sales that dilute shareholders; the value and liquidity of the digital assets that make up most of its liquid holdings; the commercial progress of its licensee Unbuzzd Wellness Inc., on which its unbuzzd royalty and equity stake depend; the continued listing of its Class B Subordinate Voting Shares on Nasdaq, including the minimum bid price requirement; the outcome of its litigation against CIBC World Markets and RBC Dominion Securities; and the concentrated voting power of its Class A Multiple Voting Shares. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This page shows no share quote. Quantum BioPharma is a foreign private issuer: it files annual reports on Form 20-F and interim results on Form 6-K rather than Forms 10-K and 10-Q. Figures are from its Form 20-F for 2025, its Form 6-K reports through December 7, 2026 (including the unaudited interim financial statements for the quarter ended September 30, 2026) and its investor presentation dated September 2026, the latest available when this page was built. All money is in US dollars as reported.</p>
+  </div>
+</footer>
+
+<script>
+/* mediaconsole motion: inlined by scaffold.mjs at the end of body, identical on every page; never edit it.
+   Sets html.js, runs the ONE reveal observer (fires the mc:reveal hook), scroll-spy, hamburger aria, and the
+   #hero-motif .paused toggle (off-screen, hidden tab, [data-motif-toggle]). Null-guarded: a failure reveals everything. */
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var hasIO='IntersectionObserver' in window;
+  function fire(el,name,detail){
+    var ev;
+    try{ev=new CustomEvent(name,{bubbles:true,detail:detail})}
+    catch(x){ev=d.createEvent('CustomEvent');ev.initCustomEvent(name,true,false,detail)}
+    el.dispatchEvent(ev);
+  }
+  /* mc:reveal fires ONCE per .reveal element, bubbling, as .in lands; detail.reduced is true under reduced motion.
+     Components hook here (counters.js) instead of adding a second observer. */
+  function show(el){
+    if(el.classList.contains('in'))return;
+    el.classList.add('in');
+    fire(el,'mc:reveal',{reduced:reduce});
+  }
+  try{
+    var els=[].slice.call(d.querySelectorAll('.reveal'));
+    if(reduce||!hasIO){els.forEach(show)}
+    else{
+      var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);show(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }
+  }catch(err){root.classList.remove('js');[].forEach.call(d.querySelectorAll('.reveal'),function(el){el.classList.add('in')})}
+  try{
+    var burger=d.querySelector('.nav-burger'),links=d.getElementById('nav-links'),nav=d.querySelector('.site-nav');
+    if(burger&&links){
+      var setOpen=function(o){links.classList.toggle('open',o);burger.setAttribute('aria-expanded',o?'true':'false')};
+      burger.addEventListener('click',function(){setOpen(!links.classList.contains('open'))});
+      links.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setOpen(false)});
+      d.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&links.classList.contains('open')){setOpen(false);burger.focus()}});
+    }
+    if(nav){var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8)};window.addEventListener('scroll',onScroll,{passive:true});onScroll()}
+  }catch(err){}
+  try{
+    var na=[].slice.call(d.querySelectorAll('.nav-links a[href^="#"]:not(.btn)'));
+    if(na.length&&hasIO){
+      var so=new IntersectionObserver(function(en){en.forEach(function(e){
+        if(!e.isIntersecting)return;var id='#'+e.target.id;
+        na.forEach(function(a){var on=a.getAttribute('href')===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+      })},{rootMargin:'-40% 0px -55% 0px'});
+      na.forEach(function(a){var t=d.getElementById(a.getAttribute('href').slice(1));if(t)so.observe(t)});
+    }
+  }catch(err){}
+  /* hero motif pause: toggles .paused on #hero-motif (off-screen, hidden tab, or the user's [data-motif-toggle]).
+     The class is the whole contract: substrate CSS pauses every CSS animation inside it; JS motifs watch it (wave.js). */
+  try{
+    var motif=d.getElementById('hero-motif');
+    if(motif&&!reduce){
+      var hero=d.getElementById('hero')||motif,hv=true,user=false,tg=[].slice.call(d.querySelectorAll('[data-motif-toggle]'));
+      var sm=function(){var p=user||!hv||d.hidden;motif.classList.toggle('paused',p)};
+      if(hasIO)new IntersectionObserver(function(en){en.forEach(function(e){hv=e.isIntersecting});sm()},{threshold:0}).observe(hero);
+      d.addEventListener('visibilitychange',sm);
+      tg.forEach(function(b){
+        b.setAttribute('aria-pressed','false');
+        b.addEventListener('click',function(){user=!user;tg.forEach(function(t){t.setAttribute('aria-pressed',user?'true':'false')});sm()});
+      });
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
